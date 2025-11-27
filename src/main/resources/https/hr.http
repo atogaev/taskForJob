@@ -1,0 +1,20 @@
+###CREADE
+POST http://localhost:8080/api/v1/hr/create
+Authorization:Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5OTg5MDEyMzQ1NjciLCJ1c2VyTmFtZSI6Ijk5ODkwMTIzNDU2NyIsInJvbGVzIjoiUk9MRV9IUiIsImlhdCI6MTc2NDEzNTMwOCwiZXhwIjoxNzY0MjIxNzA4fQ.DH-WcHK3OyLHJMAPDwAe1vsR39OZ3q53aPiHDzxQcc5MvlBmztcX_K_IyeBwey1_
+Content-Type:application/json
+
+{
+  "name": "Xolmad",
+  "position": "Qorovul"
+}
+
+
+
+###Filter
+POST http://localhost:8080/api/v1/hr/filter
+Authorization:Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5OTg5MDEyMzQ1NjciLCJ1c2VyTmFtZSI6Ijk5ODkwMTIzNDU2NyIsInJvbGVzIjoiUk9MRV9IUiIsImlhdCI6MTc2NDEzNTMwOCwiZXhwIjoxNzY0MjIxNzA4fQ.DH-WcHK3OyLHJMAPDwAe1vsR39OZ3q53aPiHDzxQcc5MvlBmztcX_K_IyeBwey1_
+Content-Type:application/json
+
+{
+  "position": "qoro"
+}

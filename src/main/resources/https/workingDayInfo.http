@@ -1,0 +1,14 @@
+###Create
+POST http://localhost:8080/api/v1/working_day_info/create
+Authorization:Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5OTg5MDEyMzQ1NjciLCJ1c2VyTmFtZSI6Ijk5ODkwMTIzNDU2NyIsInJvbGVzIjoiUk9MRV9IUiIsImlhdCI6MTc2NDEzNTMwOCwiZXhwIjoxNzY0MjIxNzA4fQ.DH-WcHK3OyLHJMAPDwAe1vsR39OZ3q53aPiHDzxQcc5MvlBmztcX_K_IyeBwey1_
+Content-Type: application/json
+
+{
+  "arrivalTime": "2025-11-20T09:00:00",
+  "profileId": "f69801ad-5679-4a63-b236-ab8d15c7c3a1"
+}
+
+###GetPage
+GET http://localhost:8080/api/v1/working_day_info/getInfo?month=11
+Authorization:Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5OTg5MDEyMzQ1NjciLCJ1c2VyTmFtZSI6Ijk5ODkwMTIzNDU2NyIsInJvbGVzIjoiUk9MRV9IUiIsImlhdCI6MTc2NDIyNDAyNiwiZXhwIjoxNzY0MzEwNDI2fQ.x3XiZPd249g23OCDM_JIVpY9F4ZtMkmlS9mbbjJKdhSotVSjSxoJdX9ijHNAbJvt
+Content-Type: application/json
